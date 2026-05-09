@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Logs & Temporary Data
+logs/batches/
+logs/checkpoints/
+logs/*.log
+logs/*.done
+
+# Large Datasets (Keep master, ignore intermediate)
+# datasets/zeros_phase3.csv  <-- Keep this
+datasets/tmp/
+
+# OS
+.DS_Store
+Thumbs.db

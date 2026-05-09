@@ -1,0 +1,22 @@
+{
+  "experiment_id": "EXP_20260509_145440_phase2_full_pipeline",
+  "name": "phase2_full_pipeline",
+  "params": {
+    "precision_dps": 50,
+    "t_start": 0.0,
+    "t_end": 50.0,
+    "num_points": 2000,
+    "method": "Riemann-Siegel Z-function (sign change + Illinois refinement)"
+  },
+  "results": {
+    "num_zeros_found": 10,
+    "max_validation_error": 7.105427357601002e-15,
+    "mean_raw_spacing": 3.959900815104178,
+    "std_raw_spacing": 1.5413773073421801,
+    "mean_norm_spacing": 0.9310251740830569,
+    "std_norm_spacing": 0.27980743188527846
+  },
+  "elapsed_seconds": 5.618969699367881,
+  "output_dir": "experiments\\EXP_20260509_145440_phase2_full_pipeline",
+  "timestamp": "2026-05-09T14:54:45.901418"
+}
